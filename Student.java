@@ -1,0 +1,22 @@
+package practice3;
+
+public class Student {
+   final static int MAX_YEARS = 11;
+    static int studentCount;
+
+    static {
+       //MAX_YEARS = 12;
+        studentCount = 0;
+    }
+
+    int age;
+    String name;
+
+        Student(int someAge, String someName){
+            this.age = someAge;
+            this.name = someName;
+            studentCount ++;//инкремент увеличение значение на 1
+        }
+    //static void printMaxYears(){System.out.println();
+    }
+
